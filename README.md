@@ -32,7 +32,7 @@ pip install pandas scikit-learn nltk
 
 ```
 resume-screening-system/
-├── project2-itsolera.ipynb     # Main notebook, run this
+├── project.ipynb     # Main notebook, run this
 ├── README.md
 ```
 
@@ -42,7 +42,7 @@ resume-screening-system/
 
 1. Clone the repository
 2. Download the dataset from the link above and place the CSV file in the same folder as the notebook
-3. Open project2-itsolera.ipynb in Jupyter Notebook or JupyterLab
+3. Open project.ipynb in Jupyter Notebook or JupyterLab
 4. Run all cells from top to bottom
 5. The final output will show resumes ranked by similarity score
 
